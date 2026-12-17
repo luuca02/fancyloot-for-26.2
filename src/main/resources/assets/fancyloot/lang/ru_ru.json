@@ -1,0 +1,14 @@
+{
+  "config.fancyloot.title": "Настройки ${mod_name}",
+  "config.fancyloot.category.general": "Основные настройки",
+  "config.fancyloot.option.enabled.name": "Включён",
+  "config.fancyloot.option.enabled.description": "Включает или выключает все функции мода.",
+  "config.fancyloot.option.item_render_mode.name": "Стиль выброшенных предметов",
+  "config.fancyloot.option.item_render_mode.description": "Меняет вид предметов, лежащих на земле.",
+  "enum.fancyloot.item_render_mode.vanilla": "3D - Вращение (Стандартный)",
+  "enum.fancyloot.item_render_mode.facing_3d": "3D - К камере",
+  "enum.fancyloot.item_render_mode.standing_3d": "3D - Вертикально",
+  "enum.fancyloot.item_render_mode.spinning_2d": "2D - Вращение",
+  "enum.fancyloot.item_render_mode.facing_2d": "2D - К камере",
+  "enum.fancyloot.item_render_mode.standing_2d": "2D - Вертикально (Стиль 1.7.x)"
+}

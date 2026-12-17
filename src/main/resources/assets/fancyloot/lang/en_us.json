@@ -1,0 +1,14 @@
+{
+  "config.fancyloot.title": "${mod_name} Settings",
+  "config.fancyloot.category.general": "General Settings",
+  "config.fancyloot.option.enabled.name": "Enabled",
+  "config.fancyloot.option.enabled.description": "Toggles all mod features.",
+  "config.fancyloot.option.item_render_mode.name": "Dropped item mode",
+  "config.fancyloot.option.item_render_mode.description": "Changes how items look on the ground.",
+  "enum.fancyloot.item_render_mode.vanilla": "3D - Spinning (Vanilla)",
+  "enum.fancyloot.item_render_mode.facing_3d": "3D - Facing camera",
+  "enum.fancyloot.item_render_mode.standing_3d": "3D - Standing",
+  "enum.fancyloot.item_render_mode.spinning_2d": "2D - Spinning",
+  "enum.fancyloot.item_render_mode.facing_2d": "2D - Facing camera",
+  "enum.fancyloot.item_render_mode.standing_2d": "2D - Standing (Legacy 1.7.x rendering)"
+}
